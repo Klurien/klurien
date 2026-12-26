@@ -8,6 +8,7 @@
 [![Email](https://img.shields.io/badge/Email-stanleyklurien%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:stanleyklurien@gmail.com)
 [![X](https://img.shields.io/badge/X-@Kluriendenova-334155?style=flat-square&logo=x&logoColor=white)](https://x.com/Kluriendenova)
 [![Klurien Terminal](https://img.shields.io/badge/Live-Klurien%20Terminal-0f766e?style=flat-square&logo=vercel&logoColor=white)](https://klurien-terminal.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-klurien.github.io-0f766e?style=flat-square&logo=githubpages&logoColor=white)](https://klurien.github.io)
 
 </div>
 
